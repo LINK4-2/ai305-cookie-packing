@@ -1,0 +1,151 @@
+{
+  "commit": "2c36be484fe4f3eb5abc1c73c03597a887ef68fd",
+  "protocol": "course-v1",
+  "profile": "basic",
+  "prompt": "Fill the target box.",
+  "cases": [
+    {
+      "id": "2x5@basic",
+      "task": "2x5",
+      "group": "standard",
+      "profile": "basic",
+      "episodes": 10
+    },
+    {
+      "id": "2x10@basic",
+      "task": "2x10",
+      "group": "standard",
+      "profile": "basic",
+      "episodes": 10
+    },
+    {
+      "id": "missing-columns",
+      "task": "missing-columns",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "2x10-missing-columns",
+      "task": "2x10-missing-columns",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "partial-gaps",
+      "task": "partial-gaps",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "2x10-partial-gaps",
+      "task": "2x10-partial-gaps",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "cross-column",
+      "task": "cross-column",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "2x10-cross-column",
+      "task": "2x10-cross-column",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "sparse-exact-ten",
+      "task": "sparse-exact-ten",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "2x10-sparse-exact-twenty",
+      "task": "2x10-sparse-exact-twenty",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "tilted",
+      "task": "tilted",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "2x10-tilted",
+      "task": "2x10-tilted",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "whole-row-lean",
+      "task": "whole-row-lean",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    },
+    {
+      "id": "2x10-whole-row-lean",
+      "task": "2x10-whole-row-lean",
+      "group": "expanded",
+      "profile": "basic",
+      "episodes": 5
+    }
+  ],
+  "max_steps": {
+    "2x5": 6000,
+    "2x10": 12000,
+    "missing-columns": 6000,
+    "2x10-missing-columns": 12000,
+    "partial-gaps": 6000,
+    "2x10-partial-gaps": 12000,
+    "cross-column": 6000,
+    "2x10-cross-column": 12000,
+    "sparse-exact-ten": 6000,
+    "2x10-sparse-exact-twenty": 12000,
+    "tilted": 6000,
+    "2x10-tilted": 12000,
+    "whole-row-lean": 6000,
+    "2x10-whole-row-lean": 12000
+  },
+  "source_hashes": {
+    "tasks/cookie_transfer.py": "663a238c53e58eeb70c24133a29c26a7dd6b5afc47b7f96952a6573f60bdf202",
+    "tasks/cookie_2x10.py": "fa27e9a460c58c69d03b18811768b379997c55bb0589db6fcaaa24fca35dbc19",
+    "tasks/cookie_2x10_settings.py": "9aa98446f665f3f84c25ee3b80519368db53f2f94ce6ff10d3a56ed4a700b6f5",
+    "tasks/cookie_scenarios.py": "522d6a468e8faebf4326d9dded9802600b8b0179120714f732f0794cd287ca27",
+    "config.py": "63ef0bcdc9d0c9da411f7ab8d8f8785a437a2de181d3df84a9d92743383f7c12",
+    "sim/env.py": "717861ec6ef8910a72783864923ed84043dc9bb2cf10d3c956b25b13c9e828b5",
+    "sim/actions.py": "736ed22cce5915912c68451550d2e1a7b5a5fbdb1f4dc85916d3fec5c6f0911d",
+    "sim/object_builder.py": "4f52d0b9f19ca58c37277ad85ffaa11c76f511f1b31b5d05f017005f9d8f746f",
+    "sim/randomization.py": "41a5d81e95a4018d2e648980d18813780e4e0626865791cc006df70f4faf6b1a",
+    "controllers/batch_expert.py": "3093179d1483945ee7c8f5958fd14c9a75263b46422b5dbf0af0db2635cbd440",
+    "controllers/same_column_batch_expert.py": "198ce6d9c2890794854655650339935bf119345d782d95cd39a1fa48d0900e37",
+    "controllers/cookie_2x10_expert.py": "c132cfe8926b08222cd1c14e59c1e968c2fe9641ac3c9d0ffcf2b3824eec7cf0",
+    "tasks/source_clearance.py": "f4f6159d6c08e399f83cebecaee5d94267c9c1e84f9edde59deab07f6bf82f30",
+    "tasks/expanded_ik.py": "75e095269ac8c9278bc18dca4099293ca9467f1ba6013f669cde897edb02581f",
+    "controllers/course_expert.py": "4f8f4b301f619384a555fb75e07a306a7a6d33bf84febc272efc730666fe6bae",
+    "controllers/course_sparse_expert.py": "7c3063f07d1c48bc36e3f67902a41fe2b402bdf1e5524487bfb6840f58955e5d",
+    "workflows/benchmark.py": "3dd035d93b204cb90689d85c79d2f2217a37e5d1e5c02dce97d2dde78956140f",
+    "workflows/episode_execution.py": "d915c74ba565a12aa4a514170c081ec6cc3f4b4a8e9012aabd851046e24cf0e6",
+    "workflows/cookie_2x10_execution.py": "8b1a172eef81df2bb67b504db2084bbd6ee6d99a3d6815bae4ea4637b37387f2",
+    "workflows/course_protocol.py": "d8cc34d5c9d694799cf6e6b4dcbd995290b96f128124915bb05e274c27adb5a9",
+    "workflows/course_benchmark_cli.py": "01dec0e607c3280e0ce3c5c601dd909e7d8964fbd4c7a59107aaf12ea1bc546f",
+    "configs/cookie_batch.yaml": "62f6c8638955c84761b8f3c6ef6198ecb448aafb839f72103844f4a154812df9",
+    "configs/cookie_2x10.yaml": "f8199215a88c66c8fa345767fb23a50e39be514ae81ac5fb5822f9eddf06d8af",
+    "configs/randomization.yaml": "4ca7e80144d2f350bdcb275614c670313410ac7d341d1f85a7eaf095fa7cafb0",
+    "configs/randomization_2x10.yaml": "b8c8dd5347b07369504d5b4b680a49e67e4083472584cdf7f5e04ee202027180"
+  },
+  "seed_start": 0,
+  "total": 80
+}

@@ -1,0 +1,53 @@
+{
+  "config": {
+    "model": "dp",
+    "seed": 3051407,
+    "planned_steps": 22000,
+    "microbatch": 32,
+    "accum": 1,
+    "lr": 0.0001,
+    "horizon": 16,
+    "history": 2,
+    "exec_steps": 8,
+    "target": "relative_joint_7_absolute_grip",
+    "checkpoint_interval": 2000,
+    "max_seconds": 2550,
+    "protocol": "4178872bcc85406e827ed7716157a66d3618838474096a1c10a3d93d4da56b9c",
+    "manifest": "b3182fb4e4a38b93d9237ca20ab48a0232981f9920aaa6913039420a6ec3badd",
+    "versions": {
+      "sim": "2c36be484fe4f3eb5abc1c73c03597a887ef68fd",
+      "rdt_code": "cd79363a1387e8f81c7724d070ef7e45fd23150f",
+      "rdt": "robotics-diffusion-transformer/rdt-1b@eb09036cc64ca4945051acbd1bd581d30a1d7711",
+      "pi05": "lerobot/pi05_base@22c30e5b34f9e7ab738b1b34fc2fc5ecfe2d28f0",
+      "lerobot": "0.5.1"
+    },
+    "gpu": "1",
+    "gpu_name": "NVIDIA GeForce RTX 4090"
+  },
+  "steps": 22000,
+  "train_seconds": 2038.83,
+  "best_step": 22000,
+  "validation": {
+    "mae": 0.004465222824364901,
+    "joints": 0.004363970831036568,
+    "grip": 0.005173985380679369
+  },
+  "checkpoint": "f883a17690705400dbe09a2beb88fb2ad8728902343a59890b3f6939bc3b8695",
+  "training_samples_by_task": [
+    88000,
+    88000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000,
+    44000
+  ],
+  "peak_gib": 6.19
+}

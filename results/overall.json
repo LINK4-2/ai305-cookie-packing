@@ -1,0 +1,67 @@
+{
+  "expert": {
+    "n": 80,
+    "success": 74,
+    "score": 1145,
+    "maximum": 1200,
+    "nonzero": 79,
+    "fill": 0.963125,
+    "mean_steps": 1039.6375,
+    "failures": {
+      "Cookie slipped out of batch during transport": 1,
+      "batch phase timeout; contacts=[1.3338270287932223, 1.3328236522316952]": 1,
+      "batch phase timeout; contacts=[1.4500604315121681, 1.4483469568920722]": 1,
+      "batch phase timeout; contacts=[1.4914558247800003, 1.2736161668054808]": 1,
+      "batch phase timeout; contacts=[1.30646276367186, 1.3044160609979039]": 1,
+      "batch phase timeout; contacts=[1.293492666462933, 1.2980232076034797]": 1
+    }
+  },
+  "act": {
+    "n": 80,
+    "success": 9,
+    "score": 411,
+    "maximum": 1200,
+    "nonzero": 53,
+    "fill": 0.38125000000000003,
+    "mean_steps": 8384.7875,
+    "failures": {
+      "max_steps_exceeded": 71
+    }
+  },
+  "dp": {
+    "n": 80,
+    "success": 1,
+    "score": 261,
+    "maximum": 1200,
+    "nonzero": 41,
+    "fill": 0.231875,
+    "mean_steps": 8936.225,
+    "failures": {
+      "max_steps_exceeded": 79
+    }
+  },
+  "rdt": {
+    "n": 80,
+    "success": 0,
+    "score": 5,
+    "maximum": 1200,
+    "nonzero": 1,
+    "fill": 0.003125,
+    "mean_steps": 9000,
+    "failures": {
+      "max_steps_exceeded": 80
+    }
+  },
+  "pi05": {
+    "n": 80,
+    "success": 0,
+    "score": 16,
+    "maximum": 1200,
+    "nonzero": 5,
+    "fill": 0.016875,
+    "mean_steps": 9000,
+    "failures": {
+      "max_steps_exceeded": 80
+    }
+  }
+}
