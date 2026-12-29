@@ -1,0 +1,91 @@
+{
+  "validation_sha256": "7e3f066053c0032332644c40a3e3f2899813522aa74310aed56ee1f5fdf83d30",
+  "training_frames": 408683,
+  "validation_frames": 49021,
+  "modes": {
+    "uniform": {
+      "2x5": {
+        "early160": 32896
+      },
+      "2x10": {
+        "early160": 14472
+      },
+      "partial-gaps": {
+        "early160": 15320
+      },
+      "2x10-partial-gaps": {
+        "early160": 6768
+      },
+      "sparse-exact-ten": {
+        "early160": 1377
+      },
+      "2x10-sparse-exact-twenty": {
+        "early160": 6677
+      }
+    },
+    "early160": {
+      "2x5": {
+        "early160": 32896
+      },
+      "2x10": {
+        "early160": 14472
+      },
+      "partial-gaps": {
+        "targeted_draws": 11000,
+        "in_window": 22460,
+        "candidate_frames": 4000,
+        "early160": 22460
+      },
+      "2x10-partial-gaps": {
+        "targeted_draws": 11000,
+        "in_window": 16087,
+        "candidate_frames": 4000,
+        "early160": 16087
+      },
+      "sparse-exact-ten": {
+        "targeted_draws": 11000,
+        "in_window": 12036,
+        "candidate_frames": 4000,
+        "early160": 12036
+      },
+      "2x10-sparse-exact-twenty": {
+        "targeted_draws": 11000,
+        "in_window": 15966,
+        "candidate_frames": 4000,
+        "early160": 15966
+      }
+    },
+    "closure": {
+      "2x5": {
+        "early160": 32896
+      },
+      "2x10": {
+        "early160": 14472
+      },
+      "partial-gaps": {
+        "targeted_draws": 11000,
+        "in_window": 20541,
+        "candidate_frames": 3331,
+        "early160": 15788
+      },
+      "2x10-partial-gaps": {
+        "targeted_draws": 11000,
+        "in_window": 20277,
+        "candidate_frames": 7380,
+        "early160": 6970
+      },
+      "sparse-exact-ten": {
+        "targeted_draws": 11000,
+        "in_window": 16291,
+        "candidate_frames": 20083,
+        "early160": 2089
+      },
+      "2x10-sparse-exact-twenty": {
+        "targeted_draws": 11000,
+        "in_window": 21232,
+        "candidate_frames": 8100,
+        "early160": 7722
+      }
+    }
+  }
+}

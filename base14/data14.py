@@ -1,6 +1,7 @@
 """One joint training pool, episode splits, aligned camera and action chunks."""
 
 import json
+import os
 from functools import lru_cache
 from pathlib import Path
 
@@ -13,6 +14,19 @@ SEED = 3051407
 HORIZON = dict(act=50, dp=16, pi05=50, rdt=64)
 HISTORY = dict(act=1, dp=2, pi05=1, rdt=2)
 EXEC = 8
+ACT_SAMPLING = os.getenv("BASE14_ACT_SAMPLING", "uniform")
+if ACT_SAMPLING not in ("uniform", "early160", "closure", "early160_2x5"):
+    raise ValueError(f"Unknown ACT sampling mode: {ACT_SAMPLING}")
+GRASP_THRESHOLDS = {
+    "sparse-exact-ten": 0.5,
+    "2x10-sparse-exact-twenty": 0.75,
+    "partial-gaps": 0.75,
+    "2x10-partial-gaps": 0.75,
+}
+
+
+def closure_frames(grip, threshold):
+    return np.flatnonzero((grip[:-1] >= threshold) & (grip[1:] < threshold)) + 1
 
 
 def stats(x):
@@ -154,6 +168,21 @@ class Mix14:
         self.history = np.arange(1 - HISTORY[name], 1)
         self.future = np.arange(HORIZON[name]) - int(name == "dp")
 
+    def targeted_pool(self, pool, task):
+        d = self.data
+        if ACT_SAMPLING in ("early160", "early160_2x5"):
+            return pool[pool - d["start"][pool] < 160]
+        windows = []
+        for lo in np.unique(d["start"][pool]):
+            hi = d["end"][lo]
+            grip = d["action"][lo:hi, 7]
+            centers = closure_frames(grip, GRASP_THRESHOLDS[task])
+            if not len(centers):
+                raise ValueError(f"{task} episode at frame {lo} has no closure")
+            for center in centers:
+                windows.append(np.arange(max(lo, lo + center - 40), min(hi, lo + center + 41)))
+        return np.unique(np.concatenate(windows))
+
     def sample(self, n, valid=False):
         # Interleave 2 standard scenes twice and the other 12 once. An episode's
         # duration cannot increase the total probability allocated to its task.
@@ -166,6 +195,15 @@ class Mix14:
             pool = np.flatnonzero((self.data["task_id"] == t) & (self.data["valid"] == valid))
             choice = np.random.default_rng(SEED + 1000 * int(valid) + t + 100)
             out[tasks == t] = choice.choice(pool, size=(tasks == t).sum())
+            task = TASKS[t]
+            if not valid and self.name == "act" and ACT_SAMPLING != "uniform" and task in GRASP_THRESHOLDS and (ACT_SAMPLING != "early160_2x5" or not task.startswith("2x10")):
+                positions = np.flatnonzero(tasks == t)
+                quota = len(positions) // 4
+                if quota:
+                    targeted = self.targeted_pool(pool, task)
+                    rng = np.random.default_rng(SEED + 2000 + t)
+                    slots = rng.choice(positions, size=quota, replace=False)
+                    out[slots] = rng.choice(targeted, size=quota)
         return out
 
     def __getitem__(self, i):

@@ -1,0 +1,2361 @@
+{
+  "server_root": "/data/AI305/ai305group7/cookie-packing-base14",
+  "expert_metadata_files": 471,
+  "files": [
+    {
+      "path": "data/base14/manifest.json",
+      "bytes": 184101,
+      "sha256": "bc5a97c892f40cb391f14669d7a64034a8f7d5e6269e03bbae2bc72c4d8f241b"
+    },
+    {
+      "path": "logs/sampling-audit.json",
+      "bytes": 2068,
+      "sha256": "7f4543cb9cbf45a93adf8413baaf5cd478c63c1dfd46e9cb7f22b4ce253312eb"
+    },
+    {
+      "path": "runs/act-sampling-early160_2x5/act/done.json",
+      "bytes": 1405,
+      "sha256": "77af542ef6b46d4df5094f6013c63cfd4acfd2a4e42cc14fd3de704faf0a6191"
+    },
+    {
+      "path": "runs/act-sampling-uniform/act/done.json",
+      "bytes": 1400,
+      "sha256": "6818748f7661e60bd6746cec4e69a1ae912916baec5c56b780602ea60cc8756c"
+    },
+    {
+      "path": "runs/act-sampling-early160/act/done.json",
+      "bytes": 1400,
+      "sha256": "d0d183927c1ec43ea21d0bb5aeb1561472adf20107fa07206dcf5e97f3e0f9cb"
+    },
+    {
+      "path": "runs/act-sampling-closure/act/done.json",
+      "bytes": 1400,
+      "sha256": "baa40a6bf8aeb8085eb07e9ef7cdf24937fcae19349147d61b4fb499558c69ca"
+    },
+    {
+      "path": "runs/act-sampling-early160_2x5/act/summary.json",
+      "bytes": 1018,
+      "sha256": "36b2297c3d81b83f959cb2a7ababd29b58c5251e986c5c2a26a2ab5bffcf6332"
+    },
+    {
+      "path": "runs/act-sampling-uniform/act/summary.json",
+      "bytes": 1017,
+      "sha256": "25870be3bb853b2bbb368dadc6a30a4ab535bbf9b032083c136571c2f12a1295"
+    },
+    {
+      "path": "runs/act-sampling-early160/act/summary.json",
+      "bytes": 1017,
+      "sha256": "9ac301a8c4ece3efd9c9a4a570fa041142cbc17003adbe8e1cf51f529f2720f7"
+    },
+    {
+      "path": "runs/act-sampling-closure/act/summary.json",
+      "bytes": 1018,
+      "sha256": "95ea29b5b0caf62e1d6a5a860975e02fbaa8d3eba3d01abf073281f56bf02a94"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410000/episode.json",
+      "bytes": 31358,
+      "sha256": "f0a677622d8edb38674b4015535a61ed9a95ee5f00a66fecdff34f87e562afdf"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410001/episode.json",
+      "bytes": 31449,
+      "sha256": "cff0efbdc0bf846bc7fc997be41903e71ad877561f098d8ac4c13af2759de675"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410002/episode.json",
+      "bytes": 31460,
+      "sha256": "49ee66fb6d6f815dd7dd36ba1574520752c03cc9868cd7c81567d804a10e2ddd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410003/episode.json",
+      "bytes": 31457,
+      "sha256": "b9af2d4321ff7defb4226e54f0b3ade2ded7f8c6098f0522a88070929442401f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410004/episode.json",
+      "bytes": 31423,
+      "sha256": "5e6ea2e8eda7fe9f1d9cc3a048dcd4bb047b0c4dd40a3bc9bc82727a35ab0433"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410005/episode.json",
+      "bytes": 31357,
+      "sha256": "86fdd2385b92e122701d1bba78a4f51c8cd93fcad75b0ce88a997bc74dbfafae"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410006/episode.json",
+      "bytes": 31440,
+      "sha256": "d7a17f7cfdb6d5440294aa002e8d464d34bba824763b1a604db4af6d40833645"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410007/episode.json",
+      "bytes": 31459,
+      "sha256": "d79d68a259efbed6c379194ded504e25ea932c86462a44262afd7021d89a86e9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410008/episode.json",
+      "bytes": 31404,
+      "sha256": "2c6deb8cd9d25b74cf554e5c835c58208a995993d23d94f61737f5110cbb949b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410009/episode.json",
+      "bytes": 31355,
+      "sha256": "d3d16ea7d89e6d433d18c07abe8fb3b109343a0aac616c4905fa6d96369df135"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410010/episode.json",
+      "bytes": 31446,
+      "sha256": "a65a906c6683dfb04ff424064978b1f13ff7e322e61066df8dc869d20b6792fd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410011/episode.json",
+      "bytes": 31435,
+      "sha256": "8abda061827374282179d617c5535d4ff850eaace6bcf2147ff3b96323eb95c5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410012/episode.json",
+      "bytes": 31327,
+      "sha256": "eafdcfc0c343b9619172d86113a92014684ba3b08868604c7de7279c5f2c7586"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410013/episode.json",
+      "bytes": 31414,
+      "sha256": "7df9e311ebf2984847c18348d3f4a2d389f5eba36f8677dca05f814e4a2d1555"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410014/episode.json",
+      "bytes": 31329,
+      "sha256": "f2685d31fef76e0ad8cc07e2c40a110c5d6b2121d6e0d3995ab6b637aa9cca38"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410015/episode.json",
+      "bytes": 31352,
+      "sha256": "2dd90fba85b67bf6acc85c04964c6cb37a9cfd61f465ec734a57fbc0166e1380"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410016/episode.json",
+      "bytes": 31403,
+      "sha256": "0f820c22ebe03c090fb8bca6798f35bf734980e46a6116902c7090af8bc0a0a5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410017/episode.json",
+      "bytes": 31468,
+      "sha256": "802e8ebf57d37a229e7774bfc2be3288a37893ede04c4c868ebf49c8411af04b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410018/episode.json",
+      "bytes": 31468,
+      "sha256": "8151c2df2c5a0403cb8cf722a55d2f54c78bb10c9dac5fc98c841e9d65c83911"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410019/episode.json",
+      "bytes": 31451,
+      "sha256": "9ec204d63dd38afcdb1c314639174df6259af23960af41004de09f538e4f2b2a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410020/episode.json",
+      "bytes": 31370,
+      "sha256": "3dead4ba4d8a5ff7701121eb7472983c8911dbf374f5b3173f83d8eaa45cf363"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410021/episode.json",
+      "bytes": 31454,
+      "sha256": "5aadb47b66980a0d411bcf41d5f39465e46f6ffdb01a67c99d0fc49448dd4646"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410022/episode.json",
+      "bytes": 31461,
+      "sha256": "604ec099deaecf57207dbacdc48e5e000c32692622578235490dfbea86221918"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410023/episode.json",
+      "bytes": 31443,
+      "sha256": "cfa2318bcdef3f5ed1576c22b9ad2c9c54ae4857a6efda7b408a3b8209218cc4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410024/episode.json",
+      "bytes": 31431,
+      "sha256": "c69fbacfa557cc38a318264037cb687ebd326b1c589e140818155ea7a25d94dd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410025/episode.json",
+      "bytes": 31468,
+      "sha256": "d616cb7847b2efdf43eb9bca3226e016f879fdb79d77da41a15602f1bd2d21ca"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410026/episode.json",
+      "bytes": 31415,
+      "sha256": "3899dab898e55b986539c1ed2e1296969800455b0700affa79b54f9d21961afe"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410027/episode.json",
+      "bytes": 31426,
+      "sha256": "34f6d2d23c7174941c44bda7096651f9d50052c60a37baad95000959dc9f8f24"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410028/episode.json",
+      "bytes": 31306,
+      "sha256": "0e76fd88d6b52d8a387bd824f40d581bacddbde800fed3e4209cbcab570a5cc6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410029/episode.json",
+      "bytes": 31462,
+      "sha256": "c346e7d3e17fe103a69e39928de526de42ea33609701eb836e2ccaa17b28e25e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410030/episode.json",
+      "bytes": 31435,
+      "sha256": "a1892bd48b64e539db102aaee37641ce47e9c11148362d1a59b042fc25e29a85"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410031/episode.json",
+      "bytes": 31397,
+      "sha256": "27a9dc9365c8d7aeb0739ff1556caa03979453443aabdd694e6f395fcb377931"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410032/episode.json",
+      "bytes": 31438,
+      "sha256": "993a74ae4a398748ddd6db46d0102b2f05c3f49f63be8eff9975821ea8a6404d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410033/episode.json",
+      "bytes": 31463,
+      "sha256": "7c7552f715699b1cabaf9909ee181147ba97874a2f411514f554a2c91052ecea"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410034/episode.json",
+      "bytes": 31453,
+      "sha256": "85f2be83a22f4c39c39e5b3e563d35801da69de8cbb9c61740e5463defa0d3a8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410035/episode.json",
+      "bytes": 31451,
+      "sha256": "fabcc2ef1dc015b31d0b84aef2bdce13cbafd90f44445081dd0d05ab2db9d936"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410036/episode.json",
+      "bytes": 31440,
+      "sha256": "b90ac9795c64698993775843ee18b6e099d23960e56c238de7c022d22caa8b54"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410037/episode.json",
+      "bytes": 31344,
+      "sha256": "93ee5607ad23d61e795aca60f44c6d098fdad2db5f61360c2139842f19ec2dbc"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410038/episode.json",
+      "bytes": 31471,
+      "sha256": "892c731e4765163659d3cd64bfa74b237a212f51a25e812e3fbf2930df87c01f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410039/episode.json",
+      "bytes": 31465,
+      "sha256": "b25b1877ee036a78f73b3f029d2dfd3d88b4edfd6523b4353726924dd8784601"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410040/episode.json",
+      "bytes": 31441,
+      "sha256": "a67e00b259c7e31446e05d501bb03fbb8225a1360f55766192eef072b5a019ed"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410041/episode.json",
+      "bytes": 31469,
+      "sha256": "6f1dda71f6d53bbf2f30e23289ab016bc357a84587d7247ab040dddef952293c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410042/episode.json",
+      "bytes": 31448,
+      "sha256": "abd294bd09cbf090fab7a5d459cdcbbc7fe87893aa88f4d949b37c0cec50618b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410043/episode.json",
+      "bytes": 30551,
+      "sha256": "17bee69e2ac7996d2cb173436fb976c0b830f951c25c0ce88526a0ac1b02c664"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410044/episode.json",
+      "bytes": 31407,
+      "sha256": "b4cd1d6417b0116244478fdd5320bbcc3a6fabd6118fb5628c1938e46d68b5a9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410045/episode.json",
+      "bytes": 31416,
+      "sha256": "ee36f5d12307b5463ba8cf276677796f951588d27039229fdcec9394096139da"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410046/episode.json",
+      "bytes": 31442,
+      "sha256": "0464305209efa85f97d8afb003280e8b5364e8bcd2185889661e53b9cfaf5ddb"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410047/episode.json",
+      "bytes": 31465,
+      "sha256": "48c2199b577d846b795a93343a9b613058ace85ffd5da04f5e66f9864bc62e63"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410048/episode.json",
+      "bytes": 31471,
+      "sha256": "dad60ba20b8a41c8d0811a39feabe5c452c3c3835e5a371af57323172448674c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410049/episode.json",
+      "bytes": 31448,
+      "sha256": "95d6219322269d68f05dc8362c6ad9c6e1890fcfe0dc8663e3bddd7fc190f8ea"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410050/episode.json",
+      "bytes": 31356,
+      "sha256": "c950364c1ca6abc4d9321a4998642db12a80c2f39fbd817e5409eefac3b0d021"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410051/episode.json",
+      "bytes": 31369,
+      "sha256": "605f4ca648ba55e1f5ec7e66522b17a85a9bd3df040cfd42aa047d1b50e18009"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410052/episode.json",
+      "bytes": 31347,
+      "sha256": "ef090886e33b169edb105ae128a2585fe5cddcc934257ae6e2dea7b06bae2687"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410053/episode.json",
+      "bytes": 31410,
+      "sha256": "c41122e530311a4d5a9a3e3fcaf221c22bda6af291ec8e74297a4afff2f4363e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410054/episode.json",
+      "bytes": 31424,
+      "sha256": "2a24b343f643eb8417fbe761da171d0f21b1345821a8972487a9f118681d0c35"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410055/episode.json",
+      "bytes": 31442,
+      "sha256": "4a5b3ade55f7a034afa0c5e337decd75fa04d575bf639852d844877889d794d6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10/410056/episode.json",
+      "bytes": 31398,
+      "sha256": "165e2a1b2b9eb33af28af6d121954369bc3040cad512cfbdbbebd84e486cd33b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470000/episode.json",
+      "bytes": 29878,
+      "sha256": "62aacae8aa454b9ccd1f5b19ce0b57246ffbcc81d0da3dfafa83c75a39efb7d3"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470001/episode.json",
+      "bytes": 29846,
+      "sha256": "43c369cf13434c1173dc68c9aa86d26d57491c86dcd13170545635069adf5597"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470002/episode.json",
+      "bytes": 29856,
+      "sha256": "1a89555a1134d0eb73f3e6bf6c6c5ee229f19d00776f78a2ca34274c4b3a965c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470003/episode.json",
+      "bytes": 29832,
+      "sha256": "0e1d62976da5399750af50f219bce204db21dc24318d181c276cdeb24af7f79c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470004/episode.json",
+      "bytes": 29857,
+      "sha256": "de158f68860cbd532fd351671cd79c058b42df3600abc540f6bec4529cf92d5a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470005/episode.json",
+      "bytes": 29873,
+      "sha256": "d59144bf16e27c0e5a2afb35caaf9dc0795cdaff86bf236a907624aa683be12f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470006/episode.json",
+      "bytes": 29862,
+      "sha256": "0bcb18f063e4555527a3ce03652f9ef77b5c69aefc204c33d6aca93ca7202bef"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470007/episode.json",
+      "bytes": 29837,
+      "sha256": "10bc63651b44e4cf0c29e812db810e397b8733c95fc2af885ab1159d9e01ac99"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470008/episode.json",
+      "bytes": 29874,
+      "sha256": "17db7602cf46801143738532e5e0471026ba1953d066fb1bbf6ad4707b446454"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470009/episode.json",
+      "bytes": 29825,
+      "sha256": "e778ce35c9d2127f0ce63af410f46906b8897eb84803f709e1f64c61ca2b84d3"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470010/episode.json",
+      "bytes": 29834,
+      "sha256": "f8f8d9cea3fe37d42ff719a13a078a94e28bf5f44c28e22aad54775859c0e856"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470011/episode.json",
+      "bytes": 29849,
+      "sha256": "22f49a6967c49f09b94e6ffa14ad30977265d2d398949e8ff970102371d50f66"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470012/episode.json",
+      "bytes": 29827,
+      "sha256": "bc20f2b12fda1d0ecbc055253776b4bfa701c58b363feb8c1663ff7ebf9b5374"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470013/episode.json",
+      "bytes": 29792,
+      "sha256": "d98f050a75b5afffd430350774f3fe939a5d64896fb1be3eb78aa5876218106f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470014/episode.json",
+      "bytes": 29803,
+      "sha256": "4cfe7ed520fe377c862f3d012bfb0211546c359a4e211e25669de0ca04f4fcc5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470015/episode.json",
+      "bytes": 29843,
+      "sha256": "86484cb3b3deafa70711c0784f3f35f3794cdc57877ee95a7838caa4e639283d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470016/episode.json",
+      "bytes": 29861,
+      "sha256": "49ccf750c0acec7851b39973d32100e0f401726bf53d8d394e725b662a83b9c4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470017/episode.json",
+      "bytes": 29844,
+      "sha256": "cf27a29022028b728b056d72d127147b3f41adede12b9297774202b56a2036a7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470018/episode.json",
+      "bytes": 29862,
+      "sha256": "393c2e04ddc67ba9278b8acb8c92973428451ebea79c598b7abe59a4c912fc94"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470019/episode.json",
+      "bytes": 29843,
+      "sha256": "d6eb79fecba8ba21319f475c497ed6eb37e86a8b5eabb74335232a3089ad2047"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470020/episode.json",
+      "bytes": 29816,
+      "sha256": "f2654aedcfadec47fb68f5244ebb0b0353b2ed981de6848cf3bee58f35da9eb7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470021/episode.json",
+      "bytes": 29849,
+      "sha256": "fb1a94a22be1cf376977517914c844864672000c81f2b9cacc6ad3c04f46788f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470022/episode.json",
+      "bytes": 29837,
+      "sha256": "fd282355726eee38c7eb295da316f3e90ad6408f73b613d8dc49e5e397e1ba7b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470023/episode.json",
+      "bytes": 29789,
+      "sha256": "fb29b0501e211a3251c078350f335c6a9552de5508223b134f0f500dde22476b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470024/episode.json",
+      "bytes": 29844,
+      "sha256": "996197af0b17d8157755ec040c954b63ede03d410644b1b29841c4042f2b7bdf"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470025/episode.json",
+      "bytes": 29865,
+      "sha256": "1af93e33c689fc38d12c75dfb1aa414cbbed6f6ea8a5a5ae353582e26df79e1d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470026/episode.json",
+      "bytes": 29840,
+      "sha256": "43cfe3a988b3bce19a9ca3df3f701e5ded03f82904416aede3b68127914d9320"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-cross-column/470027/episode.json",
+      "bytes": 29824,
+      "sha256": "11b8787768154606a1b7924b0079225e8dbc3b7eee651097bdd2336cc4bf4ae1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430000/episode.json",
+      "bytes": 30450,
+      "sha256": "f9fe60116bacac14c9f5fa6779fdb79c2902fd370e1dc732233bc7b9f4919ede"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430001/episode.json",
+      "bytes": 32759,
+      "sha256": "5da7a967c31e4ea32c1e6bb3270fe5388b89a4d534be46bc487e5180ad60463c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430002/episode.json",
+      "bytes": 30459,
+      "sha256": "866763e68a8f938d140f69e90711eb18e38dad060773315c987ee3cc0f0d0475"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430003/episode.json",
+      "bytes": 32633,
+      "sha256": "3d2ad421abbed597f4a3613dbd53cae6d50ff909e37df87788bc5057ba356de6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430004/episode.json",
+      "bytes": 32646,
+      "sha256": "9cecdc3cdd905743a86e890eca0cabf4c5206df3082559c87b6bd07d10f051bd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430005/episode.json",
+      "bytes": 30466,
+      "sha256": "e5c2a2df58790c10dbf99065a1eeeab67a7503bdea3b53d39919d3be7e0bedbe"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430006/episode.json",
+      "bytes": 32752,
+      "sha256": "959aaa761b7c093dbd83b248ce798eb41416cd9b2ce2e41a19da1d09f08a2b73"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430007/episode.json",
+      "bytes": 29842,
+      "sha256": "a70de292f33255bf956f092bf2077b9356c87f970b3644f4a4e59c97a87cc5f8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430008/episode.json",
+      "bytes": 30412,
+      "sha256": "eb29ab6556b4da8bcca3126ce320bc41fbf3685d8cd9ddc52a5e2da053c855dd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430009/episode.json",
+      "bytes": 32633,
+      "sha256": "8dd2831b66a890cd77691f0f4997b7df545d8d5b1105e6ef229df936ce1cfd9e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430010/episode.json",
+      "bytes": 32627,
+      "sha256": "d3c851da7dc55ceccb36cbd538a71bdcdae383f57bbb2b8a6f7ffccc4b194960"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430011/episode.json",
+      "bytes": 32594,
+      "sha256": "ef880dc039706555ca84ae95b4cff3b73f63fead6a28b4efde7f4e975d596a4e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430012/episode.json",
+      "bytes": 30371,
+      "sha256": "0beb9daeb37a1a2a42be566d0ce6df6c58f17bb3f0e055981b5ba4f15fa8b74c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430013/episode.json",
+      "bytes": 32621,
+      "sha256": "274674ba46b689b541177be0a532d29e42edd305e6f999a2a9f31f25a6947536"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430014/episode.json",
+      "bytes": 32763,
+      "sha256": "0ad4be328d6f8669da66e7ac19ce36ee536264d447ca603034d909db7a311d7b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430015/episode.json",
+      "bytes": 32608,
+      "sha256": "653a9a99b053a9800c2a6e80f6bb816eaade9d7112eee867dc49e729cec75746"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430016/episode.json",
+      "bytes": 30454,
+      "sha256": "9ee893121d7fd63a7dd832878e4c5af81e1b507c682939474294cc944537fef3"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430017/episode.json",
+      "bytes": 32636,
+      "sha256": "7a48dd0b0c3cf6f5186266a2b0c6dd6607c9bf3e448f6b29059f556515565416"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430018/episode.json",
+      "bytes": 30392,
+      "sha256": "d0b56266e17f53abb9ffae147749982280ae0773fc19aa70485ae2e312873b27"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430019/episode.json",
+      "bytes": 30410,
+      "sha256": "efbf5a056828daa5268fecd0ef827a7f11cc908feb67a81494aae80aabc21e6b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430020/episode.json",
+      "bytes": 32640,
+      "sha256": "87d7c3cc97d693ef85ed10d91ec4046d7d764c8ddc1e63d537457711f29a09dc"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430021/episode.json",
+      "bytes": 32628,
+      "sha256": "328d536d327cf07ff1b045f5ad1163c99c7710d780be1a216b1e879bb69a61ef"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430022/episode.json",
+      "bytes": 32604,
+      "sha256": "67cd2f5a4826b6878fc8f56c9654df49d2878e9bc2b3b7c13b6a63c36648a42b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430023/episode.json",
+      "bytes": 32627,
+      "sha256": "f92421edfaf1a6b61d7f36446220a51e14cf1500ee2397636dd28315b8a9b24f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430024/episode.json",
+      "bytes": 30339,
+      "sha256": "84b3910cf3fc8f2f481224e9195dcabfad5cf58de30362685a176c51a18736ef"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430025/episode.json",
+      "bytes": 30471,
+      "sha256": "a19a20dfe1a4aef6bfd1bca671d21a2e275b1685b7056a968d8ae61963c5224b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430026/episode.json",
+      "bytes": 32727,
+      "sha256": "a2cec836a00754457f2c5ebab9bd63e603ed2f0890446b0164944381e3a87f72"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430027/episode.json",
+      "bytes": 32643,
+      "sha256": "d25a359f1350a8b0bc3c5c89a0d39ade78db934f0a4d1c9ce75a45963719a78e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-missing-columns/430028/episode.json",
+      "bytes": 32656,
+      "sha256": "9ae8e4d060343ca5947de6e376aed6dab7073fba1b31b4ea061d736ac255b299"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450000/episode.json",
+      "bytes": 32424,
+      "sha256": "50f01807dedb8f278778232f848aa5ae50535ecb42295397d34714dfdf8a2a70"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450001/episode.json",
+      "bytes": 32406,
+      "sha256": "76248d23c533246d548b4b010f2d452cb42df614f043c2f65d985e5b34ddb23a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450002/episode.json",
+      "bytes": 32406,
+      "sha256": "ef73d95782436843c70f7b2bdc83f72f9606b105a4d548fa72bd303a94d22943"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450003/episode.json",
+      "bytes": 32407,
+      "sha256": "98331b37ce161a1849325ae8e753c15dad15b80b374f6c9da2d2109b089f9b1f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450004/episode.json",
+      "bytes": 32403,
+      "sha256": "d313bf0930648644bcf24b0eaa399a08d222d7ed1900ae109c3412f31c93400c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450005/episode.json",
+      "bytes": 32400,
+      "sha256": "851344f28678fff59bd9fb37b1beca9681d7c612d5babc2e91453051552b3909"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450006/episode.json",
+      "bytes": 32368,
+      "sha256": "40043c223244e4cb329c91d1387441108d8fab84342805651aa0963fb735c6b1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450007/episode.json",
+      "bytes": 32386,
+      "sha256": "c1796c461423a47dfe56a8ffc36861cf34b9d4bd18468056a473c47321cc5c81"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450008/episode.json",
+      "bytes": 32403,
+      "sha256": "c2c3e4e5cd7dba4ac09cbf9d289c1653229c8ac4abc1edc7f63e28d2e9d2b018"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450009/episode.json",
+      "bytes": 32396,
+      "sha256": "dadcbf1215722fb0851f9db314cf6d423376928595edc06acdc9609e46f26788"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450010/episode.json",
+      "bytes": 32382,
+      "sha256": "48e2908393121274c8d6a19920d1e2e15d09d786e6700699a1decda67fb0fcad"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450011/episode.json",
+      "bytes": 32383,
+      "sha256": "5dfcf8a66924f197c88ed615d2d095210b5a274a4ea1d256951aa735b909ac54"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450012/episode.json",
+      "bytes": 32411,
+      "sha256": "b260bd46ae4c020c2a96c856867d41b97956a163fb3f775bc9d9ffaebe0ae6fd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450013/episode.json",
+      "bytes": 32402,
+      "sha256": "63853e8d674db9681e68e7391bca6d726fa7da95eefad111792fcdd45dc044b4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450014/episode.json",
+      "bytes": 32305,
+      "sha256": "a1df912307d2ef196f92c0d9d29c0f719623610bbf5bb0e264c8668143267d6c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450015/episode.json",
+      "bytes": 32415,
+      "sha256": "0c2353c3f19cf85482ad42cc7c80b53e46b0d4bf7724bd30304476bad2939971"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450016/episode.json",
+      "bytes": 32343,
+      "sha256": "758837b0f2f24dd76e4ed1a8b491057eef2ddd556afa8f15b4d9389d6d54a7a1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450017/episode.json",
+      "bytes": 32397,
+      "sha256": "0a93d5e54aa06c4da0cc071a20c62b0971fd6217b5f58e05a724f0630834be35"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450018/episode.json",
+      "bytes": 32413,
+      "sha256": "44bba04e296faae56cae459f8ed71524308594699a89b742401dc63dd434f090"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450019/episode.json",
+      "bytes": 32415,
+      "sha256": "63912a11275025341ad09d9e7c061b1b7453c94b0cb9a6a91169903f21fd3ebb"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450020/episode.json",
+      "bytes": 32417,
+      "sha256": "651c03db265d0d70cef786e53f236ad4a965f7e99cb9f987708278120090fbed"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450021/episode.json",
+      "bytes": 32398,
+      "sha256": "acf822b42c3b7f970ea9065719fd7886370901ce9c68606e736543f330b213b4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450022/episode.json",
+      "bytes": 32363,
+      "sha256": "616c3e7d8f75f12305d6772837339020dcddd1ce2e48f7b6f4aabca1be262559"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450023/episode.json",
+      "bytes": 32397,
+      "sha256": "736c62a9bb2e2c6de23e7ee4c984421387cb78fbc9f3d79e72caf5f0ccbd970e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450024/episode.json",
+      "bytes": 32406,
+      "sha256": "3d6137826339e6158dfdcb131c752788f6c2286176021847f3088cdd0362abce"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450025/episode.json",
+      "bytes": 32401,
+      "sha256": "44e4f3228b9b1785cc1a7e14c2420c4345e00ed2c7302d78bbe68c41c90ac75d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450026/episode.json",
+      "bytes": 32406,
+      "sha256": "abaacbf95fd11de3a1181c779f2596a39c3f00dd6d7b4878f9240685840702cd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-partial-gaps/450027/episode.json",
+      "bytes": 32374,
+      "sha256": "c2a394bfa4296e9b61006d54abdb88a5b897e3e4549cda74f6998c3425e23248"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490000/episode.json",
+      "bytes": 28564,
+      "sha256": "719e2655ef2060c8f257a0fc1e054d973966aaa39fca634465ab27b74c9bc1c4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490001/episode.json",
+      "bytes": 28574,
+      "sha256": "9c1b2823d3c7525e18fbf3f2d807fdf45e8d12731b4bd4065adacaa49c193e76"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490002/episode.json",
+      "bytes": 28550,
+      "sha256": "a3d5c11e7dc9945bea41668c1577c2583998ad50e3b50820fad1f8518c278724"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490003/episode.json",
+      "bytes": 28530,
+      "sha256": "4251c49b853cbae912d2ba685ca47d20e851d279d2ed488902a817fd72db74a3"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490004/episode.json",
+      "bytes": 28567,
+      "sha256": "71aab53126bdcf92566beff0105dd29c7d47bf82f0507f1f40cc109861125ba9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490005/episode.json",
+      "bytes": 28517,
+      "sha256": "3295f22e1caabc4ae7d8b812a6b0453d1cd0ed2d66c576f9a7d57db6f7faaffd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490006/episode.json",
+      "bytes": 28532,
+      "sha256": "fec4dbe40659711b98bf282a46c3cb8cc0a1f6f97d88cfd8111b8b929ae2235d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490007/episode.json",
+      "bytes": 28557,
+      "sha256": "2627f88255001d78e093506c7ec171f740f8c71bb1846e23a0e851c8b65fe7ff"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490008/episode.json",
+      "bytes": 28522,
+      "sha256": "f4904b13433c3410f7e24ddfade0694f94bb34e8368b067eb503dcad64615924"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490009/episode.json",
+      "bytes": 28565,
+      "sha256": "3d8b64046a588551ad7349935723013293783d2229ee231978d419c5997e22b9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490010/episode.json",
+      "bytes": 28572,
+      "sha256": "5a7cbce1337edaed9a28cd561b5a6c2b1fc1910235a06d727898e947cd4b8906"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490011/episode.json",
+      "bytes": 28532,
+      "sha256": "68ae2a36bbdf6ff15b7002ce069d5879ed1c7d8a8e8bb5a0bea5e0d19a080dce"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490012/episode.json",
+      "bytes": 28577,
+      "sha256": "89808f29e3d3e08f031dd6a88c17deff9cae1119f4d33151f29bc60bacd65de9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490013/episode.json",
+      "bytes": 28553,
+      "sha256": "aae4d713914b1cc90904bb2addaf44190d9fcca87489bcfefde9b4b3cba3aff3"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490014/episode.json",
+      "bytes": 28521,
+      "sha256": "637be6744ef22787765d980fbb20d5d592730a5a2ca134efc72b0342f226570c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490015/episode.json",
+      "bytes": 28556,
+      "sha256": "f91239ce205bb44a7d7302b780cbf96db0b141b5cdd9a81bd937cb94991887b5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490016/episode.json",
+      "bytes": 28550,
+      "sha256": "90e97733f8ddf0892cef947b9a5cf85e172473a47cd323ff5003c195532c6566"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490017/episode.json",
+      "bytes": 27959,
+      "sha256": "ed0eb9dc24805e75b185c4c24ae81d408e8af656bd58f49aef6008da801f043e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490018/episode.json",
+      "bytes": 28561,
+      "sha256": "28ca64a3574688ca39f0a5f4ae5ce8e36168d6718602417013613546ab54fcff"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490019/episode.json",
+      "bytes": 28566,
+      "sha256": "07502fcf879a33267e4e6f03af0be240d3c0230a6095d0eaf821a822d2629b7f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490020/episode.json",
+      "bytes": 28560,
+      "sha256": "bc061cf439e9b926764ebff529cd9dc89adb816daf7103d0baff749a05495c8d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490021/episode.json",
+      "bytes": 28537,
+      "sha256": "564a46eef1489099ba46a5a0b45c84588c5b88fd55a5f68772e49db834a1d8b1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490022/episode.json",
+      "bytes": 28577,
+      "sha256": "29e6cf818a506af920fd92d3aa6e5167b2cee775f21914b40670979d7b9c8538"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490023/episode.json",
+      "bytes": 27908,
+      "sha256": "f26f88dddd84d1a8c420c90b64b00116947edcda17e02363161936bb06585aca"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490024/episode.json",
+      "bytes": 28530,
+      "sha256": "98fe286f789a83f990d0b64d3f4c155d4939e05536ca5c29f97b78266c521e9a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490025/episode.json",
+      "bytes": 28577,
+      "sha256": "ebdc088311b4aaa8961f4f8f66ccb161a24ad6e1243b61cb5a82f3225ec62fb0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490026/episode.json",
+      "bytes": 28559,
+      "sha256": "9bc1f301e103f855824fe8e8f804d7c1b050616fe264dcad55f35d3f3131d991"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490027/episode.json",
+      "bytes": 28564,
+      "sha256": "88e1993ba696357072ce88e0b122cb49ba95da085eefe08710bda3d806ab3dc0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490028/episode.json",
+      "bytes": 28583,
+      "sha256": "fc665cc7650a1fe07410925eab23844fca1201720b6db1c297e7f56c49af8f0f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-sparse-exact-twenty/490029/episode.json",
+      "bytes": 28533,
+      "sha256": "e7674679fe34501f7ed84257483c66c8c7b740b386ae575be142fbd9f6740138"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510000/episode.json",
+      "bytes": 35090,
+      "sha256": "bf99fb7aac08fb841577e136a2043d5d066ac698e5c8d88e7aff568facb68aff"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510001/episode.json",
+      "bytes": 35078,
+      "sha256": "fbb75f130607095f4ff8df303f7165237cfca12d0d6f8056f47a0823f58f7efa"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510002/episode.json",
+      "bytes": 35060,
+      "sha256": "55463722706a9974a01b954c587ba562239f4c2ac5cc3b5f674edaa35d9f56be"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510003/episode.json",
+      "bytes": 35086,
+      "sha256": "b0aa856cfecb3df9c448576b444c1e647419cc96767eeebec82e1e77d352ec94"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510004/episode.json",
+      "bytes": 35056,
+      "sha256": "89d10200866c213887aeffbc27d1e1d7b1e42d92ecf09dbe6ca8719600398286"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510005/episode.json",
+      "bytes": 35026,
+      "sha256": "5ebff2a93256ac0eb464e0e09aba22102d5d24040f8aa21a6750a72166b4c2fb"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510006/episode.json",
+      "bytes": 35058,
+      "sha256": "12ff806804fc539ca6b9beabcc82c4473d5f511edcc12b91b6f7795b8b45a0de"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510007/episode.json",
+      "bytes": 35091,
+      "sha256": "42af80a9dec8c39ca4f0cba1f7c00ebb69f6ca0a65176bade50ff60145c3236f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510008/episode.json",
+      "bytes": 35062,
+      "sha256": "376419a9ce53a2c98fb00c1a3f74d04bee67f3c9672952a8dea32cb3e277d150"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510009/episode.json",
+      "bytes": 35112,
+      "sha256": "dad85df7f548a3cb3a5513455ccfb0dac3c73a92488fbf5f94aaa68c344a0e0b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510010/episode.json",
+      "bytes": 35025,
+      "sha256": "5180e8ab480dc26f6284fd710fb51626adb8ab1a67867bc483f41a09ba6ee72b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510011/episode.json",
+      "bytes": 35159,
+      "sha256": "c58358f4a202150fc0a959aa149fb31e926cfe9753ba88559b39a4fa55f46482"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510012/episode.json",
+      "bytes": 35082,
+      "sha256": "ab314dff67e6ca80c568960ccba3b0b6088c9ded966ee81a9ac46a898e9bfe3b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510013/episode.json",
+      "bytes": 35066,
+      "sha256": "75f29a5b5faaa57ce86150e96b5d90c21affdfa357639dfc45b80ee51858e55a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510014/episode.json",
+      "bytes": 35071,
+      "sha256": "2cf7865268b5ef5631462b9c672554e684423ece3f56b12211ebf854ffbc260d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510015/episode.json",
+      "bytes": 35091,
+      "sha256": "891a2da597e11616e3d1bbf1b9f1d742ad31f45fc809d1af6819984d0e5ef381"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510016/episode.json",
+      "bytes": 35073,
+      "sha256": "b67e50ae12cd26c39c5805332821b3c00e068bb527f64d86b7b6f96880cb55ad"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510017/episode.json",
+      "bytes": 35091,
+      "sha256": "a6a73db9493cd2e9d245b0f49a30d662f8066457f109b0f7799c511fe045c58e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510018/episode.json",
+      "bytes": 35279,
+      "sha256": "cd417fda842072963a90f85e389cc051c77cf68f410cf0ea563a6153ac8c8b1a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510019/episode.json",
+      "bytes": 35057,
+      "sha256": "d2e53063565c5e942b1e25fc5d1f01b627870144114de4f522afa443e9a2601e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510020/episode.json",
+      "bytes": 35089,
+      "sha256": "bdfed1d26a7ab6c02e2625ea208e5168fa82c8cc74d1b8e721004260d315c84c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510021/episode.json",
+      "bytes": 279,
+      "sha256": "f0bfc6846c65abbf1723240a929cd40175d4387216194056645524ca72c97b78"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510022/episode.json",
+      "bytes": 35083,
+      "sha256": "12765bec47ae67223be630cdf5e29576dbeb5324edef421c114cda84b5afc5d7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510023/episode.json",
+      "bytes": 35067,
+      "sha256": "eb049cd46f21d072b851022ae53e8d3bb5e4b0ec32bef58c3fc2c4dc9e8e7d6f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510024/episode.json",
+      "bytes": 34441,
+      "sha256": "d4d49b26ac9454035ca6f0125ea867cbf2c38b098af4e2632c5ed8aaf8d41fc1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510025/episode.json",
+      "bytes": 35340,
+      "sha256": "4e3942ff22cb89bb98009bb2d4d159093cb4abe4a7d401219153899f90b21c4f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510026/episode.json",
+      "bytes": 35099,
+      "sha256": "e0e4e5d676869288851ecf44aa51584b7a7ea6493ceca1480c7e8564d0bf9091"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510027/episode.json",
+      "bytes": 35116,
+      "sha256": "3c634358b43f8fdd3b08ded9c70895110274873fac2e0fbc3925c1b78e590ce4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510028/episode.json",
+      "bytes": 35045,
+      "sha256": "c577cef2a07dfad10bb6f1dc2916fb66f03d9905728e06f525af09082085054d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-tilted/510029/episode.json",
+      "bytes": 35057,
+      "sha256": "609798a2fe818235fc4b82ae97ea021368fb6079c5b6028626b2424791a9b0b0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530000/episode.json",
+      "bytes": 34914,
+      "sha256": "d6c31a145fd6cb00e65f8b51bb08c2df433309dc2bc972ea6b336f85ca72866e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530001/episode.json",
+      "bytes": 34805,
+      "sha256": "026d309446978f5754faa34ba5e5aea0a5a320b85e3fc36d3c3cf9860bd5562c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530002/episode.json",
+      "bytes": 34880,
+      "sha256": "37ad885726719629f9fb87044c414ca22e726b797b22cd377b01ac6078ee3bdd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530003/episode.json",
+      "bytes": 34892,
+      "sha256": "38b4a98fd34168aa2cdb58fa7ee1a6e19753530754c72477a62242105f669c02"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530004/episode.json",
+      "bytes": 34845,
+      "sha256": "13dfb670874f579dc75bfe4328659ef796a0e3182d4f6d909c7587e1bded51bf"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530005/episode.json",
+      "bytes": 34843,
+      "sha256": "a356b3e2ebaddcc12a81b0cdc893cd304fe8a892057976e09926001f90753592"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530006/episode.json",
+      "bytes": 34857,
+      "sha256": "aa64adcabecc7545741d65402c052315e85ffe0040cb82137be32c86e527b6f4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530007/episode.json",
+      "bytes": 34888,
+      "sha256": "eadc6828ec41a6369705448389e39142cc0628bacc7eb4fdf53f701351bf0312"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530008/episode.json",
+      "bytes": 34844,
+      "sha256": "94bb9958cb7caa13a32b41ce279c5801a07c4f56747f2fbdc1c35ad4714cac78"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530009/episode.json",
+      "bytes": 35059,
+      "sha256": "6702caec50cfc1a79c8079d76e7222a01b9fa1e5905321435c4a8394fc8b28d4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530010/episode.json",
+      "bytes": 34846,
+      "sha256": "758a8d52b9af062e726cd00073ea0159c7b055e2a893114907f264b15ce82051"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530011/episode.json",
+      "bytes": 34861,
+      "sha256": "a1b1953f6399828bf384e2afa74e00093c1ee4e2bbe80e9944786977021c60a5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530012/episode.json",
+      "bytes": 34832,
+      "sha256": "e4e316411984fb877668c7a5ae982163e3cec3ef4f53ed6bc2ba300d3eed7c78"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530013/episode.json",
+      "bytes": 34848,
+      "sha256": "fcf72e818b577ef91eb51b1c4cd8a80d523b77c9c520bea1b3d577c843ecb8f5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530014/episode.json",
+      "bytes": 34843,
+      "sha256": "13a942e5812d26e3963b7f47466f54aff77c06bbba8938bad7c8a73a008bcedb"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530015/episode.json",
+      "bytes": 34872,
+      "sha256": "54892ee68338876366faea8a67b66dcaabd0b746a61b196c4ba9a6ade2c92196"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530016/episode.json",
+      "bytes": 34884,
+      "sha256": "2b9dd856a2c9052d6d37bd233297a07312a4e6fc4e0b78bddb93f904a9f3d923"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530017/episode.json",
+      "bytes": 34856,
+      "sha256": "eed6b5eac1600a9c85ca6d576e1eb80d73740a127eb8222005f223349f99a2b1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530018/episode.json",
+      "bytes": 34877,
+      "sha256": "beb9daea6a15870acac66b493b375bcaa7ce802955593248209d080769884193"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530019/episode.json",
+      "bytes": 32767,
+      "sha256": "38a35bf0245314335ab06f345aa768498dc3f84758d6da917f582412abff371a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530020/episode.json",
+      "bytes": 34808,
+      "sha256": "651a2680b13b531eb72da1f962c5c60d6dcfa5125e91bb846327cf427abd4c15"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530021/episode.json",
+      "bytes": 32853,
+      "sha256": "fd4cfaad79f987f6c73595e108fb5e057616d7db1865e033e45740f86eb0d704"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530022/episode.json",
+      "bytes": 34821,
+      "sha256": "726ab96b43d13e5b2ba159ebbc62406f87c7e8afc067fb03754fcaeb1b6e79e0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530023/episode.json",
+      "bytes": 34873,
+      "sha256": "28a993e834a2e5c1ccaa6f1bf5bbadc824640f5f07bfd92566e25ea1951a0295"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530024/episode.json",
+      "bytes": 35091,
+      "sha256": "b6d478bf9af0af634a86022233d48e232f80496b8b6c383fac24f981e596b731"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530025/episode.json",
+      "bytes": 34861,
+      "sha256": "abca5e0831fddda6c54e3faf0da5d139f65536b3ed8d8b3cfefc100ac8919785"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530026/episode.json",
+      "bytes": 34832,
+      "sha256": "b810605c75d93d18227f722ac4e1583393f70fa0acb06e0772f9b8e7c3fbc681"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530027/episode.json",
+      "bytes": 34862,
+      "sha256": "b53876620739ce0106d1179c3c6b479151f3ec27c8f3c9a4c76527eb5ef2b443"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530028/episode.json",
+      "bytes": 35064,
+      "sha256": "bf1b06bd3474f75f963869ccd9aa3cc348075a2bffbde99c2b20354311908d2b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x10-whole-row-lean/530029/episode.json",
+      "bytes": 34895,
+      "sha256": "b0e1663c1d2eea8a1b3f7cf3f8c5384456b4085ccf80f56b486a886227b6cc64"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400000/episode.json",
+      "bytes": 29563,
+      "sha256": "f7f1a2204d03034721fb913a9d8accfe78cdbcb91077d8002a171bc2fa3946a4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400001/episode.json",
+      "bytes": 29553,
+      "sha256": "697b56373412c495ff20ace868b8ebaa41239ff1ce082a7daac3444da7f5e809"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400002/episode.json",
+      "bytes": 29568,
+      "sha256": "a4c8a25804d52a9fc768bcacc212c2f8d6cd06b92943a295b3d962d2dc13cfef"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400003/episode.json",
+      "bytes": 29546,
+      "sha256": "4b5fb9b74e6637779c991701aa538d8a7a66b372331aa4673fee85b7a1a634c7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400004/episode.json",
+      "bytes": 29565,
+      "sha256": "3765d5c39be267de83fb6b08eb113079c93e1127cd8541b310b610c8a29a51e9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400005/episode.json",
+      "bytes": 29596,
+      "sha256": "bdcfcdae9eb9015ce2ff465e5ff7ab52b25a707b3c01aacdf0d7c38cb3a4cafd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400006/episode.json",
+      "bytes": 29587,
+      "sha256": "f4e47bca059f77cc9c77cb6b3c5d2e02122e5f5d8988f615b246d874011d7d0b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400007/episode.json",
+      "bytes": 29556,
+      "sha256": "b1c9582f80a5bc8a91f6a310db421b40fd247dfeab0a27dad2f2eb3d06aea497"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400008/episode.json",
+      "bytes": 29560,
+      "sha256": "fe6248fb0ce986883083f1e84738d34f7154b4f54b959e36cdf097c35118fed8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400009/episode.json",
+      "bytes": 29570,
+      "sha256": "eb8e4936580e0c23cafc815a39d0e67f5170d726b6c2a387dfd28d90f532b618"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400010/episode.json",
+      "bytes": 29586,
+      "sha256": "58b1abe55e52cce06ec2af549b7d3c6886d99c8ae3a19ca352dc2a7582f3309e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400011/episode.json",
+      "bytes": 29581,
+      "sha256": "2064dbfbd66536401c6147c3268551ef830bc524b3341a4d9991d27d100e3923"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400012/episode.json",
+      "bytes": 29387,
+      "sha256": "1f024374f19d2f3c744c117b7aa6eecde6eb96c4fa8fbc5787ccfa86bf47883b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400013/episode.json",
+      "bytes": 29559,
+      "sha256": "a2ecf708f73b7459bbec1a4da2a8a80191a37c8b45a01d871f823e4c5f5086b6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400014/episode.json",
+      "bytes": 29530,
+      "sha256": "871bdb5e3701fe57f8fa8dc4e15f3e4b6261f414f630f8bff955d0f81abe1c62"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400015/episode.json",
+      "bytes": 29551,
+      "sha256": "ef1c6b2b765bb7a1b6b2f0df0b8dcedcbc00710d846eac20f8960dc50a4fbd9e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400016/episode.json",
+      "bytes": 29566,
+      "sha256": "a067362528ca8a873b5ce764d9b5f4229678cff0163e54c75b5dfbae420161fb"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400017/episode.json",
+      "bytes": 29550,
+      "sha256": "07234ca7ddfc0f665a1c0758300def6a2dff3528a7575354cfe7a047fe18df40"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400018/episode.json",
+      "bytes": 29542,
+      "sha256": "a3de5041bb6d7a4220f5bdc6f721c8abe6dcc38d1b40db2c83de4b3810e7733e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400019/episode.json",
+      "bytes": 29585,
+      "sha256": "ebd62c3d769f7da44c5a8dcb616c4d5bd8f817d37e3cc9918089448f2e6a7e8c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400020/episode.json",
+      "bytes": 29549,
+      "sha256": "0d89e0e027157f58ba82d22e23a0c73fc54b9bb519ebe258f2e0ea15935ae55b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400021/episode.json",
+      "bytes": 29568,
+      "sha256": "06be0862efe63f0fce4928e9f5fbef78c403e2069c8b422af6291bb18a700659"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400022/episode.json",
+      "bytes": 29584,
+      "sha256": "3f6a8d789e8ab1b61173d63990b120d551de14d1efdcd7cb8f333d3df8909943"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400023/episode.json",
+      "bytes": 29497,
+      "sha256": "a2fe72b97fb8fa56da6da3c1c86fac62ca026478ef4fda6a611bc4589cb9f47a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400024/episode.json",
+      "bytes": 29588,
+      "sha256": "16b01bd5a34d55d133af2b3b6b96b169d55f7459e3d7376661e3aaa71d9bd39e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400025/episode.json",
+      "bytes": 29494,
+      "sha256": "66dc90da15124fa88bb214bc0b4d28e21f966500b7d20f60b06367306cb7edd5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400026/episode.json",
+      "bytes": 29579,
+      "sha256": "f624f895cb867ae8869d9bd5db32cff5203fd783bbccb6064c8081201893281a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400027/episode.json",
+      "bytes": 29513,
+      "sha256": "c8cb603e64ffa03679d423218150d32dd76d1b4e5e604cd4b57da3d8401344e4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400028/episode.json",
+      "bytes": 29542,
+      "sha256": "90f7651a0fa0ae604a4f9651be07cd0a44f3618982e114c942de4cdb703c0d66"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400029/episode.json",
+      "bytes": 29586,
+      "sha256": "ea4598d717fb5efef13b50916889fc55b4c3fc8fcf123155a7bf224d7f2e723e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400030/episode.json",
+      "bytes": 29517,
+      "sha256": "dffdccb6940bc2f9b87bfde82c0ba3e88b929e5d26bcc48b307b66b987fa100d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400031/episode.json",
+      "bytes": 29583,
+      "sha256": "889be22f64be6c57f947ea6f7c9f0b9d1976b5114fd4eaae4c0616c0967a8970"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400032/episode.json",
+      "bytes": 29563,
+      "sha256": "e59c1edd059a12d1ea4cdfbc1026f16dfc3e3211bc0d23042513469ed8dfa56f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400033/episode.json",
+      "bytes": 29576,
+      "sha256": "434542077cbb6b1e75b125af14f06f4470f4a1c04770129b909bc744ce1ac13d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400034/episode.json",
+      "bytes": 29483,
+      "sha256": "e061ae0f1d7f8e71090e2e5a8ef8fc547fd81e58950ccc2785ee19a5b389a04e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400035/episode.json",
+      "bytes": 29565,
+      "sha256": "068f8c30be0ce1f80155affdc5bff2a547a648888e2d314669aff287bf8efd4b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400036/episode.json",
+      "bytes": 29557,
+      "sha256": "33a344539a71351a1c7d3abb6d8cc9d09d121979e237ab63a67cd6a047cacf06"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400037/episode.json",
+      "bytes": 29607,
+      "sha256": "1e030f2b1f7409801c3aca94bd69a9ddf61e7607a2bcff5182ea8db712d08822"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400038/episode.json",
+      "bytes": 29569,
+      "sha256": "1a9bff0f3b39d105516ce0efd993878e8d9404051c33f8bf7ce5961814cdc37d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400039/episode.json",
+      "bytes": 29517,
+      "sha256": "57fabbbaf7c3b137efd5156958b47e9414a57422952539dc330c3cf5e51813b1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400040/episode.json",
+      "bytes": 29573,
+      "sha256": "7438811aef28c1b9ffb4bf5bb4b28026049afefcdf5de560a69437f23ad2938c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400041/episode.json",
+      "bytes": 29573,
+      "sha256": "dce511806fc26dbcf6bd5bd0728ea1c9623ebb24dd61fcd42bf3b697f5ea2cda"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400042/episode.json",
+      "bytes": 29600,
+      "sha256": "bb7b95b0d85612811b2755552352d6b63cd9c31b9b1d42614996fc7352f23107"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400043/episode.json",
+      "bytes": 29569,
+      "sha256": "86427180c1e22cb91dc903b28e76730e6814ca80a6f9f2c3e0ab7feaa741425a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400044/episode.json",
+      "bytes": 29569,
+      "sha256": "caf1106c8f3a7fa12c802af6f65befdee1130de2ba68ad402159e70571a8cfdc"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400045/episode.json",
+      "bytes": 29554,
+      "sha256": "264e1ed69b12f5cc7807ca8e68287a1c693c5139c139906ad2d332e7151d50ab"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400046/episode.json",
+      "bytes": 29575,
+      "sha256": "85af6a8a25d66e3b85ebf6a6061bcba2cc2d2a390005b980744375098682b374"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400047/episode.json",
+      "bytes": 29561,
+      "sha256": "304e13901b07fc5e929189fb7202cb6b96eefca896f460a16fe411f660070d53"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400048/episode.json",
+      "bytes": 29544,
+      "sha256": "3ccb383dd830fc6c82f41d9f2bd750bbecdad623027eda213863893757b0d9a7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400049/episode.json",
+      "bytes": 29578,
+      "sha256": "cc2e10db13dd814c4cdcbb1a7a14944e9ca20e341af41ce9fbfe579d4284e10f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400050/episode.json",
+      "bytes": 29506,
+      "sha256": "e76c8d68d171d2ef5f504d61ce893f7cba8e78fcc21f81ff3d5981403b154576"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400051/episode.json",
+      "bytes": 29532,
+      "sha256": "c4ca77d3790460eaf41af50a877226a6d3a2c93b3273f8c6dc92e5b53583d628"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400052/episode.json",
+      "bytes": 29570,
+      "sha256": "8689bd7fec886937a9fe4ccaab37bab3f64c9df6b217168f898bcaec8e828569"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400053/episode.json",
+      "bytes": 29564,
+      "sha256": "e0fdd300a119aadbe23c321fc63cc843248052170bcd72c6d6951e2ed35baec2"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400054/episode.json",
+      "bytes": 29584,
+      "sha256": "0bc75e11cb0a7af121f0eaa6bf8b77dc1346dee73aaeec6e533277691de88c8e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400055/episode.json",
+      "bytes": 29550,
+      "sha256": "68723fb608a39709e64c357586ed0dcb1a3feba85aa75485c792979c8f802d41"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/2x5/400056/episode.json",
+      "bytes": 29543,
+      "sha256": "86482c4a4fb7dd801f7f294f67c44262c0d7949ff926b85e0681f7b437646edc"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460000/episode.json",
+      "bytes": 28673,
+      "sha256": "ab6e3f18cfea2454cfd2daab9a46bf702aad11f2d43224d7bb90a8d5dea50109"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460001/episode.json",
+      "bytes": 28637,
+      "sha256": "d61a567b0ebd27d4b65d0629784418a254b6527e08d774daa2e1b8a5fc63a2bc"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460002/episode.json",
+      "bytes": 28680,
+      "sha256": "f80995da2352f4ed929d4129a448e6790fae7dfe9693262dbaf524b16dcd7100"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460003/episode.json",
+      "bytes": 28663,
+      "sha256": "029784050f907ebe5877bfb1f2187c9f09d0d7edd9f2be1a77d171b6d941faae"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460004/episode.json",
+      "bytes": 28681,
+      "sha256": "04d708d3caaec6f78a738ae81492543ace508d53338ad8d76c2c2ff09b009cb6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460005/episode.json",
+      "bytes": 28622,
+      "sha256": "fb8c4235ef76d1c2ef8e2569a67ec084ee59b73af6b180ed44f04e24bc1b578a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460006/episode.json",
+      "bytes": 28640,
+      "sha256": "1f9fa777d298698d5f0c8e55e5aaa3411ce07e9242240acb21370b2f8d063ef6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460007/episode.json",
+      "bytes": 28642,
+      "sha256": "20ed530783d42d40109df2e3991ed08f3d6e0932d1ba1055c6d8aabf2873ad00"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460008/episode.json",
+      "bytes": 28669,
+      "sha256": "9b59461ef5c97aca03aa231bc05826a3da008d767cf08e5fdd2d9572b28bc376"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460009/episode.json",
+      "bytes": 28640,
+      "sha256": "e2e50a1e852e39c3510097e101b1d7c55824f8fe2eb0dcc1931e29167574cc9f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460010/episode.json",
+      "bytes": 28670,
+      "sha256": "9f81d5526248e1cf28258bfbb1a5eb9d856ec3194f783bd5b076d67d470ccf65"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460011/episode.json",
+      "bytes": 28653,
+      "sha256": "b681ccc17f5d83000fd173e7e31f1e621f71a0ed6366dcf433dae06eca4667f0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460012/episode.json",
+      "bytes": 28649,
+      "sha256": "0a84c6cfea51739047a0a8aebb8d5f394ca1966478364a58d531863a46107c78"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460013/episode.json",
+      "bytes": 28673,
+      "sha256": "bf05693480797935c8025e8b5755856da2530281127a972b8ee6fe555e402a89"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460014/episode.json",
+      "bytes": 28688,
+      "sha256": "bff8c2eba51018921eb530880e5fdf5a7b1f7a35f6b15ac181ee34a5ed8d6cd7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460015/episode.json",
+      "bytes": 28659,
+      "sha256": "0c6e0278e1cb25edc06b7cc0890c5dc39cc13b709ddb177b9968acafbc4564ae"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460016/episode.json",
+      "bytes": 28668,
+      "sha256": "898c35e9ae6b0153f574ae7f7c43d25615222d23500509e714d8878a767f1127"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460017/episode.json",
+      "bytes": 28638,
+      "sha256": "dd8497f3ea0310946ae99893081b8d532f39a291a500dc7992d4e02e0edbe196"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460018/episode.json",
+      "bytes": 28641,
+      "sha256": "50d92ee8252ddedf0b4bd9687c4027dc87115eabd57f301d9d656ae48bb75a4e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460019/episode.json",
+      "bytes": 28644,
+      "sha256": "4d240be5d8c73c54f26e2b268d04391fe8bda91749536146d3fd518757aa8902"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460020/episode.json",
+      "bytes": 28621,
+      "sha256": "d92706f1980c1dd37e058d4b7ac87cf81a44c37e57692865e9127b2f249a8d2a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460021/episode.json",
+      "bytes": 28596,
+      "sha256": "240a4907995f29b2c94def618edd71a09a2f357d12c605510037b56daffeef18"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460022/episode.json",
+      "bytes": 28683,
+      "sha256": "20ac765d6359197226eb24833bc58a4c29342459cbef497c13b09f06a0233e35"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460023/episode.json",
+      "bytes": 28632,
+      "sha256": "4d93eae191ccae84a90f5f4ebdf57916d33ef4bf9782a26c4a37c2bca5f12dc1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460024/episode.json",
+      "bytes": 28665,
+      "sha256": "c7a3f9a4d9041da1f0e70c6a988fec46035a3840cd3c626fc82e47d367242a80"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460025/episode.json",
+      "bytes": 28629,
+      "sha256": "242ef913cd499fc945c77afb986a20b2608642c0231be938b9fba9579e228b46"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460026/episode.json",
+      "bytes": 28650,
+      "sha256": "4aee1e6f4a7308f5e244e4d6966f1f7df8e90a923290c77fb8d2df7cb8ed6e63"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/cross-column/460027/episode.json",
+      "bytes": 28647,
+      "sha256": "41f7a91e5a4e0df466033ad4ad313951a80ce2c27e02adbba00b8bbd7263abeb"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420000/episode.json",
+      "bytes": 29254,
+      "sha256": "83ed4ff4a4b21d2bba5e922fc8346e33e637fcfbec9e1cdce26f2913f0e2f27a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420001/episode.json",
+      "bytes": 31570,
+      "sha256": "5f80f1d917eaf0a651f156bb006e826ee1e9cb51b2d47b2575001c45ef4c2672"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420002/episode.json",
+      "bytes": 29250,
+      "sha256": "f8e5a6cb57d6da32b223a2ad944db702a18367645922e845044b631d1b287c10"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420003/episode.json",
+      "bytes": 31526,
+      "sha256": "0c771f737c970293826fac266623b13d2ea3283b01d889b1235f5f6a4b01f433"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420004/episode.json",
+      "bytes": 29199,
+      "sha256": "85982c3b8a149499580b411df9b84bab0a934d446e79344e844f4f9304b40db7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420005/episode.json",
+      "bytes": 31496,
+      "sha256": "255c623aaba262ba7ebd00224f7d5d2dc674d77ad886a4f24fffe8da17209c7b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420006/episode.json",
+      "bytes": 29322,
+      "sha256": "2820c8cde9d4a5403a9b3fdab6029801d33559a4d6f8edd387e14886e16be464"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420007/episode.json",
+      "bytes": 31650,
+      "sha256": "4d266f0457435e8ffd37279652fc071cbf0fa76eba71fb1b240d04e53435e5e8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420008/episode.json",
+      "bytes": 29260,
+      "sha256": "cd483b4d5243641668f69409b649c4ebc9dfe02a7ee9ee0669188af8288ab8a8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420009/episode.json",
+      "bytes": 29204,
+      "sha256": "fe10b433d8adfa9c75bb7f6ba4b168a35ff7df402f9f066d7cb6263b3b3cbe0e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420010/episode.json",
+      "bytes": 31574,
+      "sha256": "f3c18082d39066d454019d80d5db69fe4d50b4bd1e54f50340c02eaa652e379b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420011/episode.json",
+      "bytes": 29279,
+      "sha256": "03e389f797bec27aa82862688d0a021ccf278e917e8e52d6d81eeb1fb456bbf5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420012/episode.json",
+      "bytes": 29261,
+      "sha256": "9a218cf9c85d065aba0f777fa0d95d4f89b501c3fe8516722819f4c131dbea43"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420013/episode.json",
+      "bytes": 31500,
+      "sha256": "030236245c7d40a32d87352249350007742cf024f2b6a6131efe2101d01e9986"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420014/episode.json",
+      "bytes": 29335,
+      "sha256": "ea6824ce93b643d3fbd5a041436993a24c2a007e5e3ffdff3202980581ca710d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420015/episode.json",
+      "bytes": 31593,
+      "sha256": "043424e3681b6432de75e08554de5c8fdfa4c5bf9dd15aea9189574ee474b5ef"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420016/episode.json",
+      "bytes": 31524,
+      "sha256": "80bea685777398790174b14029f309af3783a894340708de157bf0b5ca46d551"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420017/episode.json",
+      "bytes": 29332,
+      "sha256": "d2612a4a49db87b295fb7b87c70fb66aada5b5e3b6adc7d95168134a49870a2b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420018/episode.json",
+      "bytes": 29343,
+      "sha256": "c0a547e1efd0b668a3046d4f3a8f570905bed978b4e1bca6a9106d6196726598"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420019/episode.json",
+      "bytes": 31485,
+      "sha256": "d0e2e409850501750764d68690c4b7425ac9e38fa9681e15ecb6a4c060613b02"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420020/episode.json",
+      "bytes": 29326,
+      "sha256": "ef2efa22a84bff895c513f23d4dce59ad33cf93366b3fba24ea9a71db6b6b70b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420021/episode.json",
+      "bytes": 31529,
+      "sha256": "427c1f29bed2b0487f4d68a4a111b34fe9ba30e38fca431b3d93bd950a71e638"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420022/episode.json",
+      "bytes": 29340,
+      "sha256": "6177a28dc4fbfd0e8a5e3c1c10947770e7d9577479b231388e150c3d3dda3f0f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420023/episode.json",
+      "bytes": 31526,
+      "sha256": "252f01552842a6d3fcb79e4868f35f5ab53379d65460da0387545e93173ff200"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420024/episode.json",
+      "bytes": 31502,
+      "sha256": "a77ae410c67e91fc4ec7d6e9025ee7321bb99bc960f5a96d776a7ef431bc515c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420025/episode.json",
+      "bytes": 31575,
+      "sha256": "8d80bb3672bc009030ff64b4ad18f0a1b7f344e0e9b56a4b0d5fe7f97c63e5b6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420026/episode.json",
+      "bytes": 29321,
+      "sha256": "c516b1a3f7c17a667e438a76689f4fb07f52b21c0b880bf247b0ef9fbe4be333"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/missing-columns/420027/episode.json",
+      "bytes": 31581,
+      "sha256": "332b81f0be0e09fd0e84ed5d5b0e4802d76e5de688e2e1c9b24d02d1419bd43d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440000/episode.json",
+      "bytes": 31281,
+      "sha256": "8ef70bb1811d51e25c0e9a3e6faadbeaf8e4807d640b6750538a01a81c788f2c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440001/episode.json",
+      "bytes": 31282,
+      "sha256": "7ffb6b7216341ab31b9d92fbed979f552270fb6d461324ef728fe199a45a0155"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440002/episode.json",
+      "bytes": 31302,
+      "sha256": "eb9976b099dc6fb01e773ac5a8aeceed302fa6246846fc3075536a60725eee1e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440003/episode.json",
+      "bytes": 31287,
+      "sha256": "5bc51172b2fbb36007d0a43c82076a1ec238fb1a76e19c7a457dbdaff9305771"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440004/episode.json",
+      "bytes": 31253,
+      "sha256": "eb5cf72169e4516b54b30681ffb1ecfd1481908cee4cacc07b9e0b1f51e760ca"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440005/episode.json",
+      "bytes": 31270,
+      "sha256": "4174727a8c93e69c55dc69291bafaeb61b9b544e9e94789d548d64be180cc026"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440006/episode.json",
+      "bytes": 31290,
+      "sha256": "344e93a847d93c1e1f2bc3a617f78eb44f3af0113e38b842b2184b38f0c21346"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440007/episode.json",
+      "bytes": 31310,
+      "sha256": "28cc4b8851dc5f54bf4ea384eb5fd819f4c9bcd2a6d0b55ed6821e101201e428"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440008/episode.json",
+      "bytes": 31297,
+      "sha256": "4ed57394a4937b82258c7672206a1fafcd5a12eae0a8a70ee4e1547c5730885c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440009/episode.json",
+      "bytes": 31288,
+      "sha256": "48a91c504ef9909022266080e9745cc47d26796bdd8b540876cbf28844f79408"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440010/episode.json",
+      "bytes": 31298,
+      "sha256": "9ca101818abb0e2e887edfbf4aa53719b0994cadd64dbb5f532d24f4d1d51318"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440011/episode.json",
+      "bytes": 31289,
+      "sha256": "875d4e57a017ee71abab9397565c659d3ee1e352fe8b4f31f358d1f61d7c24c2"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440012/episode.json",
+      "bytes": 31291,
+      "sha256": "3338fd07349a959e819f6a3dc7101d3146342a5f1ed44dd8ab7f9901793797db"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440013/episode.json",
+      "bytes": 31306,
+      "sha256": "998c3217e8dfd41d8b0cae7ff09603d7d78359beecdc6e87a3d62b5661666b29"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440014/episode.json",
+      "bytes": 31308,
+      "sha256": "ba087f60cd37140edf95e368a5c7d1bf1461753e44b15db84ac506ca0955d703"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440015/episode.json",
+      "bytes": 31288,
+      "sha256": "653a56d5c5d8107ea7583276e155392f97afd646f1d607ed9be2f39ecb192f5a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440016/episode.json",
+      "bytes": 31291,
+      "sha256": "500889e3c62b8728e13a4e6a8b273295d4b9e4d8954d6feef8260c6f9f41d988"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440017/episode.json",
+      "bytes": 31283,
+      "sha256": "485538d4171a1b3f5179e7012ef68fcabae028491072fc0cd95d4b2e9b76c1ec"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440018/episode.json",
+      "bytes": 31295,
+      "sha256": "84ba7e46769cdff12062e731ea434126b917042f11e2677ed6f3451dce5826d7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440019/episode.json",
+      "bytes": 31291,
+      "sha256": "fdb621a8f6b90c885249a611bab45510caa5f80faece50bf8dc734ba1b015b22"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440020/episode.json",
+      "bytes": 31281,
+      "sha256": "e1a86e97546539449cef98c33ef485a4774314ae36b2b7d6ed7b3daf67dcfd39"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440021/episode.json",
+      "bytes": 31288,
+      "sha256": "516899005e6e6e2aa9fbcb74714daaf9ac461a06bc099fc4b774e0e75f8f41d9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440022/episode.json",
+      "bytes": 31321,
+      "sha256": "b1bc05c2dcc5ef6bb9f26b258526c0fa72380936dbd39f86e900dc893a79053d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440023/episode.json",
+      "bytes": 31277,
+      "sha256": "4d273ade60e8535f088afe12627c27a3f56a52794a76a2dcd8e1410635893db2"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440024/episode.json",
+      "bytes": 31285,
+      "sha256": "99c9026b26b9463a790122310670c93d1bfad73133fa88129fb3a816a68f3575"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440025/episode.json",
+      "bytes": 31295,
+      "sha256": "fc5332f6d8a09d17a94e4f3f0a0fa1a79806a059f41398bb0240cdaddd949b1f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440026/episode.json",
+      "bytes": 31289,
+      "sha256": "cd0778d6b9502eaf24072a635cf1009ff98c3ca8109446b5a2d8f1a895899a9c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/partial-gaps/440027/episode.json",
+      "bytes": 31298,
+      "sha256": "5d025f04471023f3e0893cce640fd8aec2d66c1e29e292061f8301b1b61f33d7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480000/episode.json",
+      "bytes": 26866,
+      "sha256": "77ed144fc14238f222db063ace28d35d759966d2105380894c4836700f2a6e06"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480001/episode.json",
+      "bytes": 26831,
+      "sha256": "7998edf3d4d7ce2bf66d6ab3495af1148525cdf6aaf6e5f5772e670d4be82491"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480002/episode.json",
+      "bytes": 26842,
+      "sha256": "7585fcdf0c4feab7e6c14bc9768593a7b58b25da7a97dd206e8bc3e39630b9bd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480003/episode.json",
+      "bytes": 26849,
+      "sha256": "2f05d2dbf3e9c9735a89d32f89a620feebd332698a6d919ad43315aa973970a2"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480004/episode.json",
+      "bytes": 26865,
+      "sha256": "f9cfa46831a2da8e456ced54fcb42eea1b101be4f2d083b6b2d55dced415ecb8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480005/episode.json",
+      "bytes": 26847,
+      "sha256": "056421f1b127bfb7c52754b3fdc1339022c259714d3014e8a32a0f1cf849ba01"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480006/episode.json",
+      "bytes": 26831,
+      "sha256": "671f34d693f83974fc4ac73f956cc39297f5a02513b97867dabe48ceb27c62ed"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480007/episode.json",
+      "bytes": 26876,
+      "sha256": "ead7146764638fa774006869f2da620dd361196c0af873c94bb3d04eaddbff41"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480008/episode.json",
+      "bytes": 26857,
+      "sha256": "0ac6886df7b38f1df4bd6929ee9bd04524f1ea4656ec5056d7d199f891c4aba8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480009/episode.json",
+      "bytes": 26836,
+      "sha256": "991c1707eeaec60e7295dbd82962ac2092135100b7d6554b3df8cfcd21db6254"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480010/episode.json",
+      "bytes": 26833,
+      "sha256": "cdacd9875c9621707e2dfc9b1ba2208b34c16fe6fc4cbef8018922b190cf3932"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480011/episode.json",
+      "bytes": 26286,
+      "sha256": "7d651f57e403d8de281ba2aa66670d13c1c0dede78995e1061a319c91ed449ec"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480012/episode.json",
+      "bytes": 26855,
+      "sha256": "1c7c9e0f80c1efa5d002e246159e2739d9becaf8cc671b272ed8194ac2c053a0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480013/episode.json",
+      "bytes": 26827,
+      "sha256": "fd1f705ca67c2fe2052aca79e48624c65db8989b6b08be95f40a3dd8cba79a84"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480014/episode.json",
+      "bytes": 26860,
+      "sha256": "10d57f1ff07447ae2f886ae55c0be14cba2fcb4e424bd0c193637878679c2f94"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480015/episode.json",
+      "bytes": 26843,
+      "sha256": "0a0958458c38a06b74f896e7c2e7db0e9a10e5827cef53be052778621bdba240"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480016/episode.json",
+      "bytes": 26873,
+      "sha256": "5de30538b867c81c43d49b834525e016edf779b96ce5c3b98621fd2d96e03bd8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480017/episode.json",
+      "bytes": 26836,
+      "sha256": "0e67823337085d907b64e0ba7b66755bd18c3a3dbcc3e344fd2e128a4c2a0b2a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480018/episode.json",
+      "bytes": 26856,
+      "sha256": "aad11d3a61dcbaaf59c9257c7ace75d3f9eeb16662b118f86361bd912edfa622"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480019/episode.json",
+      "bytes": 26841,
+      "sha256": "86c762c5bd2560d4dd89effc2f98b3e6893669fdb9fc23419eb332ee8ee14d0c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480020/episode.json",
+      "bytes": 26875,
+      "sha256": "047d0295f58591242944cab723d7c9faa567bed4f9d43dd0a53d87c4afc4b2b9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480021/episode.json",
+      "bytes": 26869,
+      "sha256": "41678db5503896d01f657a7bf46b1d7fa003383e36b2afb2109d192ce89431c3"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480022/episode.json",
+      "bytes": 26850,
+      "sha256": "891f7f71bd475a964013955a3274a5a2b3c0c14beb3ca01ecfc6e916c6d85d3b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480023/episode.json",
+      "bytes": 26838,
+      "sha256": "7d511d3623d5f66997ce1167443bbf74356359c18773668225b35bee7663fb80"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480024/episode.json",
+      "bytes": 26857,
+      "sha256": "ff05454074f02a53b98572451ae4bbd5846c0a40a27f425b73becfca0a6e5c25"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480025/episode.json",
+      "bytes": 26825,
+      "sha256": "0b4785329cc787fda78c2a8ac417d9d705cfad2be8ac5afa63015ca9c4b226c7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480026/episode.json",
+      "bytes": 26838,
+      "sha256": "ddd3a6cd7d105664e3a2e9b717f3948840ea2452e3362ccf39733fbe11b7b88a"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480027/episode.json",
+      "bytes": 26873,
+      "sha256": "2d5191f471be87bb9f211e445b70190c3a3f9814c4e5dab680b06edbce580ebb"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/sparse-exact-ten/480028/episode.json",
+      "bytes": 26876,
+      "sha256": "7628ebecb7f345fbf9f79b819751f3dad7399135f36fa3dca858700c76190f21"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500000/episode.json",
+      "bytes": 33996,
+      "sha256": "dcc11fb653bfa08a71a9d58f64f99bcd6007cc1bc08ffebe72e929761fe3fe81"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500001/episode.json",
+      "bytes": 33990,
+      "sha256": "aff35929ae038e511848f1f0dfeec44165e5e370d1624c20816f119787ca1ff9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500002/episode.json",
+      "bytes": 33959,
+      "sha256": "86a520c76e4c82f27d26e6cc70c3ecaaa49e25fee4a61601f4942c252345a0b9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500003/episode.json",
+      "bytes": 33965,
+      "sha256": "f6728fa2828497640d1e8adc9ab265393bce17f2ea149b26ca470ba4e035612b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500004/episode.json",
+      "bytes": 33974,
+      "sha256": "d71e1d5e17032b6781235ac79dd7bd82ce93510d87dfcac5ae34ea5b5d8658d3"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500005/episode.json",
+      "bytes": 34004,
+      "sha256": "f3175221ca0865d5e9e10211faf8cf8e5d73843a624cb9fd36e44cb126278a93"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500006/episode.json",
+      "bytes": 33961,
+      "sha256": "822217a9015a973af7215579d03e4c3a075218ce82b8280b25f4a7b5d1e6a185"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500007/episode.json",
+      "bytes": 33975,
+      "sha256": "7a95fdcef4bee0bae725e8ad2fcb1d5b7106ed5f8da3a7cf425537d17ce3798d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500008/episode.json",
+      "bytes": 33952,
+      "sha256": "3e8dbcbc077ce8a9768a6c2302ac8e222291ef0f7385715f076a48043865e506"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500009/episode.json",
+      "bytes": 33975,
+      "sha256": "57de376645fce6e2494b271a53dc82b8bdd623f06b0bc160d8dfdce914b9443c"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500010/episode.json",
+      "bytes": 33937,
+      "sha256": "c7964a2f993feea6cbe462b699788e576a8569ffb0d4b9b4a09026225ba24f49"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500011/episode.json",
+      "bytes": 33951,
+      "sha256": "f5cb847268fedf4090c8f6131c4656cd9b3bed2c2d318e0395f2c7f972fc45a5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500012/episode.json",
+      "bytes": 34001,
+      "sha256": "10886558e022100785f906cd8cf48d40b55b0c992b7142edee3e7676033a52ef"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500013/episode.json",
+      "bytes": 34000,
+      "sha256": "a543336a00d9d80c47403c112144685fddf00bf5e40ff472cd9e110aa430a8ef"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500014/episode.json",
+      "bytes": 33958,
+      "sha256": "1db68ce36114fb1a5c06994cf97ad4c784f670a758cff17f8af5b2bf05c749d9"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500015/episode.json",
+      "bytes": 33973,
+      "sha256": "3a8a17428296f3ed0c37e6550d68736d932b82e81db49b3ac1e119da84f3fd94"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500016/episode.json",
+      "bytes": 33972,
+      "sha256": "eafa1a476a737463f4b530cef78353796cbb05f520da82d43430bc1231611310"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500017/episode.json",
+      "bytes": 33963,
+      "sha256": "af321f002d412c6a864417c7b0a6a32bcefd8bc26427acc4c590ff94414f57b6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500018/episode.json",
+      "bytes": 33945,
+      "sha256": "d73cd3a3ebfd57697d2c40be38367a870b2ca6eb01c32383ccdfa8fbd67c3f5d"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500019/episode.json",
+      "bytes": 33939,
+      "sha256": "1f93260738e22a4da1f68974e9058f2d2aadac21d8edbce9d73cd27e16ec30d4"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500020/episode.json",
+      "bytes": 33943,
+      "sha256": "e03b776061e1d2220ba543420a95396273a75434699800e851f8e939bb88d8bd"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500021/episode.json",
+      "bytes": 33955,
+      "sha256": "2c373f47faa57f332c2828f533e7a172e1ce3918fcdd874dbe77057a01d83ede"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500022/episode.json",
+      "bytes": 33995,
+      "sha256": "e9de0ff6565c1a06955f7dec5689455f4cdd64a3ff945395f6eb6678dba19e11"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500023/episode.json",
+      "bytes": 33962,
+      "sha256": "77a977d28288a59fd7b92d70e7d4f357b5df8a9dd065d393b181a6ff40bb2fb1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500024/episode.json",
+      "bytes": 33973,
+      "sha256": "1a7a3ee89c70e4e5b89a700b9019f7a8b09854062a914bc4c6feb9c07ca204f6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500025/episode.json",
+      "bytes": 33948,
+      "sha256": "744cae7ec0d6d2d613849082754eaef7cb1d31b8b9cf7734b228414ede22cd30"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500026/episode.json",
+      "bytes": 33943,
+      "sha256": "6c2fc9ed664ab4413809da73e4bd63e564daba46ae36c7251230057837985830"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/tilted/500027/episode.json",
+      "bytes": 33985,
+      "sha256": "c2aa1072a27194550b2ca1be66a34da0027fec577f8d590b966db745638a625b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520000/episode.json",
+      "bytes": 33777,
+      "sha256": "be4da5706667d6dfe087f894fc23df50058c2197b67e800a08dad6e11c9cf795"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520001/episode.json",
+      "bytes": 33777,
+      "sha256": "58add15bad683d6a3b15b4e063370e3f0a1d07a6f6f84f36e7b3937dae95592b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520002/episode.json",
+      "bytes": 33745,
+      "sha256": "253d770819d44bc93943e707928ee42bf111618f0c0a5f74dbb4e17f3597b0db"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520003/episode.json",
+      "bytes": 33766,
+      "sha256": "66f901153ffeedd41ae9bf28fc10f7f1e1c550fa64ef87904f0ff08f556dd125"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520004/episode.json",
+      "bytes": 33750,
+      "sha256": "8db427e84971f2c11494dd54c8c5dea573eaf4d92710208d3f3e8009a0b11466"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520005/episode.json",
+      "bytes": 33672,
+      "sha256": "757054be99b55a77375981ac5d5b95624a124212d9e60507a1cb7416b32d6896"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520006/episode.json",
+      "bytes": 32874,
+      "sha256": "2fe5300e1bc9c669f925dd17d392c67b743817ef8e02f24c2b4e4796db31478e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520007/episode.json",
+      "bytes": 32863,
+      "sha256": "3215893f5271ccf1eed972d07d7ebe4396c8dfa8b73f27107126d01995003aa5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520008/episode.json",
+      "bytes": 33773,
+      "sha256": "a4564d7bb164acbc568a36c5eb2bf53c13329ef5f670f139f491b783ff5938b1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520009/episode.json",
+      "bytes": 33768,
+      "sha256": "4733734fa045e4ee3f32549ad7017361e0eb960ccf6da53be77362dc70e55573"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520010/episode.json",
+      "bytes": 33776,
+      "sha256": "f6980d6219e885347d84b195f3660da7608b46a36245469dd4a36bb0a99196e1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520011/episode.json",
+      "bytes": 33747,
+      "sha256": "0aff857e10c5bcd6357783dc1de31c59c4b151df70484e43ab9bd70055d24e37"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520012/episode.json",
+      "bytes": 33686,
+      "sha256": "a9d489c48d30cb4e3f79a628fbb5fcf1743faa81a49d644d6729f63b72e33ff8"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520013/episode.json",
+      "bytes": 33712,
+      "sha256": "c7e4c438328652e82eba5cec1ea63f06abfaacaa3e1f01dd753869a0838ba225"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520014/episode.json",
+      "bytes": 33729,
+      "sha256": "5fdc382bb72d63a0fb5d9b1efd8215dc7adba37b95606122d673905001b76f81"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520015/episode.json",
+      "bytes": 33769,
+      "sha256": "db5bc51f690eb927a1eee4a2a820621bafb9ab3b27f3c69d2809d662f506f45b"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520016/episode.json",
+      "bytes": 33730,
+      "sha256": "b46377217b630b3394611d05be73b4d2851894af70286576806ea611c9b15da7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520017/episode.json",
+      "bytes": 33946,
+      "sha256": "585a59f391cbe8db879b562f2e2716d5132a0ac7e82120f2bba4590d6244618f"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520018/episode.json",
+      "bytes": 33765,
+      "sha256": "9b9b4aad830b8c8ff02431bdfb1d3c820c307ea4a12770a724a15ba7b7fd80c1"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520019/episode.json",
+      "bytes": 32881,
+      "sha256": "3db6453d404a722f47d4b5dcc285d3dab7c3a99d9f385788b487942bbb1b0cf0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520020/episode.json",
+      "bytes": 33736,
+      "sha256": "449214b20f4df8fc96c665721d34c5b0219351875de62915831b9473ba69a7bc"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520021/episode.json",
+      "bytes": 33941,
+      "sha256": "0d1a5b605860f2481ca8f2f7d7f1eef7998d6a360318d640795b6b9ebe31bcce"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520022/episode.json",
+      "bytes": 33787,
+      "sha256": "1f3c90b07b76cdfc43364b19521babd80f1a5b6e2b0483300587f572c2c8db64"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520023/episode.json",
+      "bytes": 33734,
+      "sha256": "0c44de92d913650d1630f99497346ec18b695540c686bd49c6461cca376254f5"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520024/episode.json",
+      "bytes": 33786,
+      "sha256": "f9203a3827f013ea54ddffee04d632aa5abca96f88dd1af46b4fb5e750fd6fa0"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520025/episode.json",
+      "bytes": 33726,
+      "sha256": "96d10e21450541acad94a111b572bcf4de7c4bb35d5bae033f99fe38315cb55e"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520026/episode.json",
+      "bytes": 33949,
+      "sha256": "28a428bb1de3f2efa2808ec9e422469a70cd916bccabebd99a39cf8101256ad7"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520027/episode.json",
+      "bytes": 33784,
+      "sha256": "5ee41ec8b547ef8c5182830fcf5e6ff692b6c0e6f38242647905d9149adaf905"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520028/episode.json",
+      "bytes": 33761,
+      "sha256": "8af419a3a828ed0c9a46a15ed250429409572a096e64c64a274cd2707c3e22a2"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520029/episode.json",
+      "bytes": 33747,
+      "sha256": "a7aa4e838d563aaa9d2b96a6078bc53ab728e80c903288280bba88ddd1fd43f6"
+    },
+    {
+      "path": "/home/ai305/ai305group7/cookie-packing-base14-data/expert/whole-row-lean/520030/episode.json",
+      "bytes": 33673,
+      "sha256": "bb65dc432990e95ab154c8d64f58204a482252093ddbbb456d943edaf79a9f61"
+    }
+  ]
+}
